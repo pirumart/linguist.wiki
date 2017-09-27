@@ -11,53 +11,31 @@ Welcome to the data-collection-tool wiki!
 Laravel, Vuejs, HTML, CSS
 
 ### Contributing
-1. Check out dev: `git checkout dev`
-1. Update dev: `git pull`
-1. Create your branch from dev (keep it lower-slug-case)
+1. Run: `git checkout master` followed by `git pull` to update it with the lastest code.
+2. Create your branch from master (keep it lower-slug-case)
     ```bash
-    $ git checkout -b [branch name]
-    $ git checkout -b feature/users-profile-page-4.0.40
+    $ git checkout -b [branch-name]
+    
+    for example
+    $ git checkout -b feat/users-accounts
     ```
-1. Commit periodically at safe points: 
-    1. Write a micro-feature and see it working
-    1. Add your changes to staging: `git add -A` or the mobis4 alias: `ga`
-    1. Commit your staged changes: `git commit -m "Adds profile photo"`
-
-### Once your Feature is Complete
-When you near the completion of your feature, you'll take the typical steps to finish your feature: 
-1. Run your tests, fix any issues, and commit those changes. 
-1. See how many commits make up your feature: `glg`
-    1. Identify how many commits are in your feature: 
-    ```
-    | * 3e5eabd - (4 days ago) Enforces 50 char name - Corey Sanford (hotfix/salutation)
-    | * 4c2ed6d - (5 days ago) fixes permission - otim fredrick
-    | * 9e64cee - (5 days ago) updates my package.json - otim fredrick
-    | * 5f0922e - (6 days ago) fixes failing salutation tests - otim fredrick
-    |/
-    | * 1524589 - (4 days ago) Comments broken test - Jamal Alawes
-    ```
-    ^ In this example, there are four commits since `hotfix/salutation` was branched from dev. So you'll want to *squash* 4 commits... 
-  1. Squash your commits
-      1. `git rebase -i HEAD~4`
-      1. Now in vim, press down-arrow to move to the second line.
-      1. Press `SHIFT+V` to enter visual line mode. The second line should be highlighted now. 
-      1. Press down-arrow until you reach the last commit you want to squash.
+3. You are free to make periodic commits along the branch life span. 
+    * `git add .` or `git add -A`
+    * `git commit -m "creates user account"`
+4. When the feature is complete, write all possible tests and then squash your commits in preparation for a pull request. 
+    * User your branch to see how many commits u've made or u can check github and then run this command with your number of commits appended to it 
+     `git rebase -i HEAD~7`
+    * It will open in vim, and you will press down-arrow to move to the second line.
+    * Followed by `SHIFT+V` to enter visual line mode to highlight the second line. 
+    * Press down-arrow until you reach the last commit you want to squash.
       1. Press colon `:`
       1. Enter `s/pick/s/`
       1. Press `Enter` to squash the highlighted commits upwards
       1. Type `:wq` to write & quit vim
-          You should now see your squashes occurring. 
-1. Update dev: `git checkout dev && git pull`
-1. Rebase your branch on dev: `git checkout feature/my-feature && git rebase dev` (fix any merge conflics)
-1. Run tests and resolve issues: `phpunit --stop-on-failure --stop-on-error`
-1. Commit any test fixes, if they were necessary: `git add -A && git commit -am "Fixes broken tests"`
-1. Push your polished branch up to GitHub: `git push`
-
-You should see your branch on GitHub now. The CircleCI tests will run automatically. In the meantime: 
-1. Click the compare button on your branch's main view page (under the **Clone & Download** button) 
-1. Sift through your code and ensure it's air-tight, bullet-proof, robust, and flame-retardant. 
-
-
+ 
+5. Update your local master branch Run: `git checkout master && git pull`
+6. Rebase your branch on master: `git checkout feat/user-accounts && git rebase master` (fix any merge conflicts)
+7. You can now push your branch back up and submit a pull request for review. 
 
 ### Resources
 - [Laravel Framework](https://laravel.com/docs/5.4)
