@@ -1,16 +1,16 @@
 Welcome to the data-collection-tool wiki!
 
-# Setup
+### Setup
 
 
-# Programming Languages used
+### Programming Languages used
 
 
-# Contributing
+### Contributing
 
 
-# Resources
+### Resources
 
 
-# Features 
+### Features 
 To be populated with time
