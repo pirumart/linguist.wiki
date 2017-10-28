@@ -22,6 +22,7 @@ Laravel, Vuejs, HTML, CSS
 3. You are free to make periodic commits along the branch life span. 
     * `git add .` or `git add -A`
     * `git commit -m "creates user account"`
+    * `git push origin feat/user-accounts`
 4. When the feature is complete, write all possible tests and then squash your commits in preparation for a pull request. 
     * User your branch to see how many commits u've made or u can check github and then run this command with your number of commits appended to it 
      `git rebase -i HEAD~7`
