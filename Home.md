@@ -12,18 +12,19 @@ Laravel, Vuejs, HTML, CSS
 
 ### Contributing
 1. Run: `git checkout master` followed by `git pull` to update it with the lastest code.
-2. Create your branch from master (keep it lower-slug-case)
+2. All features have been listed in form of issue with a label `feature`. You can browse to [issues](https://github.com/street-lights/data-collection-tool/issues) and select a feature to work on or better yet you can create a new issue detailing what features you believe would be amazing to have. 
+3. Create your branch from master (keep it lower-slug-case)1. 
     ```bash
     $ git checkout -b [branch-name]
     
     for example
     $ git checkout -b feat/users-accounts
     ```
-3. You are free to make periodic commits along the branch life span. 
+4. You are free to make periodic commits along the branch life span. 
     * `git add .` or `git add -A`
     * `git commit -m "creates user account"`
     * `git push origin feat/user-accounts`
-4. When the feature is complete, write all possible tests and then squash your commits in preparation for a pull request. 
+5. When the feature is complete, write all possible tests and then squash your commits in preparation for a pull request. 
     * User your branch to see how many commits u've made or u can check github and then run this command with your number of commits appended to it 
      `git rebase -i HEAD~7`
     * It will open in vim, and you will press down-arrow to move to the second line.
@@ -34,9 +35,9 @@ Laravel, Vuejs, HTML, CSS
       1. Press `Enter` to squash the highlighted commits upwards
       1. Type `:wq` to write & quit vim
  
-5. Update your local master branch Run: `git checkout master && git pull`
-6. Rebase your branch on master: `git checkout feat/user-accounts && git rebase master` (fix any merge conflicts)
-7. You can now push your branch back up and submit a pull request for review. 
+6. Update your local master branch Run: `git checkout master && git pull`
+7. Rebase your branch on master: `git checkout feat/user-accounts && git rebase master` (fix any merge conflicts)
+8. You can now push your branch back up and submit a pull request for review. 
 
 ### Resources
 - [Laravel Framework](https://laravel.com/docs/5.4)
