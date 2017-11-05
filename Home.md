@@ -13,7 +13,7 @@ Laravel, Vuejs, HTML, CSS
 ### Contributing
 1. Run: `git checkout master` followed by `git pull` to update it with the lastest code.
 2. All features have been listed in form of issue with a label `feature`. You can browse to [issues](https://github.com/street-lights/data-collection-tool/issues) and select a feature to work on or better yet you can create a new issue detailing what features you believe would be amazing to have. 
-3. Create your branch from master (keep it lower-slug-case)1. 
+3. Create your branch from master (keep it lower-slug-case) to work on an issue 
     ```bash
     $ git checkout -b [branch-name]
     
