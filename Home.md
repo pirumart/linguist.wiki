@@ -40,7 +40,7 @@ Laravel, Vuejs, HTML, CSS
 8. You can now push your branch back up and submit a pull request for review. 
 
 ### Resources
-- [Laravel Framework](https://laravel.com/docs/5.4)
+- [Laravel Framework](https://laravel.com/docs/5.5)
 - [Vue](https://vuejs.org)
 
 ### Features 
